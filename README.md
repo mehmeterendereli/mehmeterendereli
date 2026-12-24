@@ -3,6 +3,8 @@
 <p align="center">
   <a href="https://www.mehmeterendereli.com/en">Website</a> ·
   <a href="https://www.mehmeterendereli.com/en/open-source">Open-source portfolio</a> ·
+  <a href="https://www.mehmeterendereli.com/en/evidence">Project evidence (EN)</a> ·
+  <a href="https://www.mehmeterendereli.com/tr/evidence">Proje kanıtları (TR)</a> ·
   <a href="https://www.linkedin.com/in/mehmeterendereli">LinkedIn</a> ·
   <a href="mailto:info@mehmeterendereli.com">Email</a>
 </p>
